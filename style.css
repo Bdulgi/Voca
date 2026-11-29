@@ -1,0 +1,261 @@
+
+/* 1. 색상 변수 */
+
+:root {
+	--background: #111318;
+	--surface: #1c1f26;
+	--surface-hover: #272b34;
+	--border: #343943;
+	--text: #eeeeee;
+	--subtext: #a0a6b0;
+	--accent: #8ca9ff;
+}
+
+
+/* 2. 전체 요소 초기화 */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--background);
+	color: var(--text);
+	font-family: "Segoe UI", sans-serif;
+	line-height: 1.6;
+}
+
+
+/* 3. 전체 화면 배치 */
+
+.container {
+	max-width: 850px;
+	margin: 0 auto;
+	padding: 40px 24px;
+}
+
+header {
+	margin-bottom: 30px;
+}
+
+	header h1 {
+		margin: 0;
+		font-size: 32px;
+	}
+
+	header p {
+		margin: 4px 0;
+		color: var(--subtext);
+	}
+
+
+/* 4. 검색 및 정렬 영역 */
+
+.toolbar {
+	display: flex;
+	gap: 12px;
+	margin-bottom: 20px;
+}
+
+input,
+select {
+	padding: 12px 16px;
+	background: var(--surface);
+	color: var(--text);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	font: inherit;
+}
+
+input {
+	flex: 1;
+	min-width: 0;
+}
+
+	input:focus,
+	select:focus {
+		outline: 2px solid var(--accent);
+	}
+
+.summary {
+	margin-bottom: 16px;
+	color: var(--subtext);
+	font-size: 14px;
+}
+
+
+/* 5. 개별 영단어 카드 */
+
+.word-card {
+	margin-bottom: 12px;
+	padding: 20px;
+	background: var(--surface);
+	border: 1px solid var(--border);
+	border-radius: 12px;
+}
+
+.word-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	width: 100%;
+	padding: 0;
+	background: transparent;
+	color: inherit;
+	border: none;
+	text-align: left;
+	font: inherit;
+	cursor: pointer;
+}
+
+.word-title {
+	display: block;
+	font-size: 23px;
+	font-weight: 600;
+}
+
+.word-info {
+	display: block;
+	color: var(--subtext);
+	font-size: 13px;
+}
+
+.arrow {
+	color: var(--subtext);
+	transition: transform 0.2s;
+}
+
+.word-header[aria-expanded="true"] .arrow {
+	transform: rotate(180deg);
+}
+
+
+/* 6. 뜻 숨기기 및 공개 */
+
+.meaning {
+	position: relative;
+	display: block;
+	width: 100%;
+	min-height: 48px;
+	margin-top: 14px;
+	padding: 12px;
+	background: var(--background);
+	color: var(--text);
+	border: 1px solid var(--border);
+	border-radius: 8px;
+	text-align: left;
+	font: inherit;
+	cursor: pointer;
+}
+
+.meaning-text {
+	visibility: hidden;
+}
+
+.meaning::after {
+	content: "뜻 확인";
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	color: var(--subtext);
+}
+
+/* 마우스를 사용하는 환경 */
+
+@media (hover: hover) and (pointer: fine) {
+
+	.meaning:hover .meaning-text {
+		visibility: visible;
+	}
+
+	.meaning:hover::after {
+		display: none;
+	}
+}
+
+/* 터치 또는 클릭으로 공개된 상태 */
+
+.meaning.revealed .meaning-text {
+	visibility: visible;
+}
+
+.meaning.revealed::after {
+	display: none;
+}
+
+
+/* 7. 변형형 상세 영역 */
+
+.details {
+	margin-top: 16px;
+	padding-top: 12px;
+	border-top: 1px solid var(--border);
+}
+
+	.details[hidden] {
+		display: none;
+	}
+
+.form-row {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 8px 0;
+}
+
+.form-label {
+	color: var(--subtext);
+	font-size: 14px;
+}
+
+.form-value {
+	text-align: right;
+	overflow-wrap: anywhere;
+}
+
+.example {
+	margin-top: 16px;
+	padding: 12px;
+	background: var(--background);
+	border-radius: 8px;
+	font-style: italic;
+}
+
+
+/* 8. 빈 목록 및 오류 메시지 */
+
+.empty-message {
+	padding: 60px 20px;
+	text-align: center;
+	color: var(--subtext);
+	border: 1px dashed var(--border);
+	border-radius: 12px;
+}
+
+
+/* 9. 모바일 화면 대응 */
+
+@media (max-width: 600px) {
+
+	.container {
+		padding: 24px 16px;
+	}
+
+	header h1 {
+		font-size: 26px;
+	}
+
+	.toolbar {
+		flex-direction: column;
+	}
+
+	.word-card {
+		padding: 16px;
+	}
+
+	.word-title {
+		font-size: 20px;
+	}
+}

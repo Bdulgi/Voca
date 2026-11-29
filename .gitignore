@@ -1,0 +1,8 @@
+# Visual Studio 설정 및 캐시
+.vs/
+*.user
+*.suo
+
+# 운영체제 임시 파일
+Thumbs.db
+.DS_Store
