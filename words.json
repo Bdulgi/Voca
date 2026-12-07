@@ -1,3 +1,996 @@
 [
-	
+	{
+		"word": "get swept up in",
+		"pos": "숙어",
+		"pronunciation": "/ɡet swept ʌp ɪn/",
+		"meanings": [
+			"~에 휩쓸리다",
+			"~에 빠져들다",
+			"~에 정신이 팔리다"
+		],
+		"forms": {
+			"3인칭 단수": "gets swept up in",
+			"과거형": "got swept up in",
+			"과거분사": "gotten swept up in",
+			"현재분사": "getting swept up in"
+		},
+		"example": "Don't get swept up in the moment."
+	},
+	{
+		"word": "atmosphere",
+		"pos": "명사",
+		"pronunciation": "/ˈæt.mə.sfɪr/",
+		"meanings": [
+			"분위기, 기운",
+			"대기, 대기권",
+			"공기"
+		],
+		"forms": {
+			"복수형": "atmospheres"
+		},
+		"example": "I got swept up in the festive atmosphere."
+	},
+	{
+		"word": "sneak",
+		"pos": "동사",
+		"pronunciation": "/sniːk/",
+		"meanings": [
+			"몰래 움직이다",
+			"살금살금 가다",
+			"몰래 들어가다",
+			"몰래 가져가다"
+		],
+		"forms": {
+			"3인칭 단수": "sneaks",
+			"과거형": "sneaked / snuck",
+			"과거분사": "sneaked / snuck",
+			"현재분사": "sneaking",
+			"현재진행형": "am / is / are sneaking",
+			"과거진행형": "was / were sneaking",
+			"관련 형용사": "sneaky (교활한, 몰래 행동하는)",
+			"관련 부사": "sneakily (몰래, 교활하게)",
+			"관련 명사": "sneakiness (교활함)",
+			"관련 표현": "sneak in (몰래 들어가다)",
+			"관련 표현 2": "sneak out (몰래 나가다)",
+			"관련 표현 3": "sneak up on (몰래 접근하다)"
+		},
+		"example": "He was sneaking out of the house at midnight."
+	},
+	{
+		"word": "glance",
+		"pos": "동사",
+		"pronunciation": "/ɡlæns/",
+		"meanings": [
+			"흘끗 보다",
+			"힐끗 쳐다보다",
+			"빠르게 훑어보다",
+			"스치다"
+		],
+		"forms": {
+			"3인칭 단수": "glances",
+			"과거형": "glanced",
+			"과거분사": "glanced",
+			"현재분사": "glancing",
+			"현재진행형": "am / is / are glancing",
+			"과거진행형": "was / were glancing",
+			"관련 표현 1": "glance at (흘끗 쳐다보다)",
+			"관련 표현 2": "glance over (빠르게 훑어보다)",
+			"관련 표현 3": "glance around (주위를 둘러보다)",
+			"관련 표현 4": "glance off (표면에 스치고 튕겨 나가다)"
+		},
+		"example": "She glances at the clock every few minutes."
+	},
+	{
+		"word": "glance",
+		"pos": "명사",
+		"pronunciation": "/ɡlæns/",
+		"meanings": [
+			"흘끗 봄",
+			"짧은 시선",
+			"힐끗 쳐다보는 눈길"
+		],
+		"forms": {
+			"단수형": "glance",
+			"복수형": "glances",
+			"가산 여부": "가산명사",
+			"관련 표현 1": "at a glance (한눈에)",
+			"관련 표현 2": "at first glance (언뜻 보기에)",
+			"관련 표현 3": "take a glance at (흘끗 보다)",
+			"관련 표현 4": "exchange glances (서로 눈길을 주고받다)",
+			"관련 표현 5": "steal a glance (몰래 흘끗 보다)",
+			"관련 표현 6": "cast a glance (눈길을 던지다)"
+		},
+		"example": "They exchanged nervous glances before entering the room."
+	},
+	{
+		"word": "That's the spirit!",
+		"pos": "관용 표현",
+		"pronunciation": "/ðæts ðə ˈspɪrɪt/",
+		"meanings": [
+			"바로 그 정신이야!",
+			"그래, 바로 그거야!",
+			"그런 자세가 중요하지!",
+			"그 기세야!"
+		],
+		"forms": {
+			"원형 표현": "That is the spirit!",
+			"축약형": "That's the spirit!",
+			"사용 상황": "상대방의 긍정적인 태도, 의욕, 용기, 결단력을 칭찬하거나 격려할 때",
+			"관련 표현 1": "That's the way! (그래, 바로 그렇게 하는 거야!)",
+			"관련 표현 2": "Keep it up! (계속 그렇게 해!)",
+			"관련 표현 3": "Way to go! (잘했어!)",
+			"관련 표현 4": "I like your attitude! (네 그런 자세가 마음에 들어!)",
+			"관련 표현 5": "That's more like it! (그래, 이제야 좀 낫네!)"
+		},
+		"example": "\\\"I won't give up, no matter how difficult it gets.\\\" \\\"That's the spirit!\\\""
+	},
+	{
+		"word": "apparently",
+		"pos": "부사",
+		"pronunciation": "/əˈpærəntli/",
+		"meanings": [
+			"보아하니",
+			"아무래도 ~인 모양이다",
+			"듣자 하니",
+			"알고 보니",
+			"겉보기에는"
+		],
+		"forms": {
+			"관련 형용사": "apparent (명백한, 겉보기의)",
+			"관련 동사": "appear (나타나다, ~처럼 보이다)",
+			"관련 명사": "appearance (외형, 외관, 등장)",
+			"비교급": "일반적으로 사용하지 않음",
+			"최상급": "일반적으로 사용하지 않음",
+			"유의어 1": "seemingly (겉보기에는)",
+			"유의어 2": "evidently (보아하니, 분명히)",
+			"유의어 3": "reportedly (전해지는 바에 따르면)",
+			"관련 표현 1": "for no apparent reason (뚜렷한 이유 없이)",
+			"관련 표현 2": "It appears that ~ (~인 것으로 보인다)",
+			"사용 상황": "정황이나 다른 사람에게서 얻은 정보를 바탕으로 사실을 전달하되, 완전히 확신하지는 않을 때"
+		},
+		"example": "Apparently, he has been working here for years."
+	},
+	{
+		"word": "goofy",
+		"pos": "형용사",
+		"pronunciation": "/ˈɡuːfi/",
+		"meanings": [
+			"엉뚱한",
+			"익살스러운",
+			"우스꽝스러운",
+			"얼빠진",
+			"바보스럽지만 재미있는"
+		],
+		"forms": {
+			"비교급": "goofier",
+			"최상급": "goofiest",
+			"관련 명사 1": "goof (얼간이, 실수)",
+			"관련 명사 2": "goofiness (엉뚱함, 익살스러움)",
+			"관련 동사": "goof (실수하다, 장난치다)",
+			"관련 부사": "goofily (우스꽝스럽게, 익살스럽게)",
+			"관련 표현 1": "goof around (장난치다, 빈둥거리다)",
+			"관련 표현 2": "goof up (실수하다, 일을 망치다)",
+			"관련 표현 3": "goofy smile (익살스러운 미소)",
+			"유의어 1": "silly (바보스러운, 장난스러운)",
+			"유의어 2": "dorky (어설프고 우스꽝스러운)",
+			"유의어 3": "ridiculous (터무니없는, 우스꽝스러운)",
+			"사용 상황": "주로 일상적인 대화에서 엉뚱하거나 우스꽝스러운 사람의 행동이나 표정을 묘사할 때"
+		},
+		"example": "He gave her a goofy smile and scratched the back of his head."
+	},
+	{
+		"word": "get carried away",
+		"pos": "숙어",
+		"pronunciation": "/ɡet ˈkærid əˈweɪ/",
+		"meanings": [
+			"너무 몰입하다",
+			"지나치게 흥분하다",
+			"감정에 휩쓸리다",
+			"기분에 취해 도를 넘다",
+			"자제력을 잃다"
+		],
+		"forms": {
+			"3인칭 단수": "gets carried away",
+			"과거형": "got carried away",
+			"과거분사": "gotten carried away",
+			"현재분사": "getting carried away",
+			"현재진행형": "am / is / are getting carried away",
+			"과거진행형": "was / were getting carried away",
+			"관련 표현 1": "be carried away by ~ (~에 휩쓸리다)",
+			"관련 표현 2": "Don't get carried away. (너무 흥분하지 마.)",
+			"관련 표현 3": "I got a little carried away. (내가 조금 지나쳤네.)",
+			"유의어 1": "get caught up in (~에 푹 빠지다)",
+			"유의어 2": "lose oneself in (~에 정신없이 몰두하다)",
+			"유의어 3": "go overboard (지나치게 행동하다)",
+			"유의어 4": "lose control (자제력을 잃다)",
+			"사용 상황": "감정, 흥분, 즐거움 등에 휩쓸려 본래 의도했던 수준 이상으로 행동할 때"
+		},
+		"example": "Sorry, I got a little carried away talking about my favorite game."
+	},
+	{
+		"word": "blissful",
+		"pos": "형용사",
+		"pronunciation": "/ˈblɪsfəl/",
+		"meanings": [
+			"더없이 행복한",
+			"황홀한",
+			"지복에 찬",
+			"평온하고 행복한"
+		],
+		"forms": {
+			"비교급": "more blissful",
+			"최상급": "most blissful",
+			"관련 명사": "bliss (더없는 행복, 황홀경)",
+			"관련 부사": "blissfully (더없이 행복하게)",
+			"관련 표현 1": "blissful ignorance (아무것도 모르기에 느끼는 행복)",
+			"관련 표현 2": "blissful smile (행복에 겨운 미소)",
+			"관련 표현 3": "blissful sleep (더없이 평온한 잠)",
+			"관련 표현 4": "blissfully unaware (아무것도 모른 채 태평한)",
+			"유의어 1": "joyful (기쁨에 찬)",
+			"유의어 2": "ecstatic (황홀해하는, 열광적인)",
+			"유의어 3": "contented (만족스러운)",
+			"유의어 4": "serene (평온한, 고요한)",
+			"반의어 1": "miserable (비참한)",
+			"반의어 2": "distressed (괴로워하는)",
+			"사용 상황": "걱정이나 고통에서 벗어나 깊은 행복과 평온함을 느끼는 상태를 묘사할 때"
+		},
+		"example": "She closed her eyes with a blissful smile on her face."
+	},
+	{
+		"word": "outright",
+		"pos": "부사",
+		"pronunciation": "/ˌaʊtˈraɪt/",
+		"meanings": [
+			"완전히",
+			"노골적으로",
+			"단호하게",
+			"숨김없이",
+			"즉석에서",
+			"전액을 지불하여"
+		],
+		"forms": {
+			"관련 표현 1": "reject outright (단호하게 거절하다)",
+			"관련 표현 2": "deny outright (완전히 부인하다)",
+			"관련 표현 3": "laugh outright (노골적으로 웃다)",
+			"관련 표현 4": "buy outright (할부 없이 완전히 구매하다)",
+			"관련 표현 5": "win outright (공동 우승 없이 단독으로 승리하다)",
+			"유의어 1": "completely (완전히)",
+			"유의어 2": "flatly (단호하게)",
+			"유의어 3": "openly (공공연하게, 숨김없이)",
+			"유의어 4": "downright (그야말로, 완전히)",
+			"사용 상황": "행동이나 판단에 타협, 유보, 숨김이 없음을 강조할 때"
+		},
+		"example": "She outright refused to answer his question."
+	},
+	{
+		"word": "outright",
+		"pos": "형용사",
+		"pronunciation": "/ˈaʊtraɪt/",
+		"meanings": [
+			"완전한",
+			"명백한",
+			"노골적인",
+			"무조건적인",
+			"전적인"
+		],
+		"forms": {
+			"비교급": "일반적으로 사용하지 않음",
+			"최상급": "일반적으로 사용하지 않음",
+			"관련 표현 1": "an outright lie (명백한 거짓말)",
+			"관련 표현 2": "an outright refusal (단호한 거절)",
+			"관련 표현 3": "an outright victory (완전한 승리)",
+			"관련 표현 4": "outright hostility (노골적인 적대감)",
+			"관련 표현 5": "an outright ban (전면적인 금지)",
+			"유의어 1": "absolute (절대적인)",
+			"유의어 2": "unconditional (무조건적인)",
+			"유의어 3": "blatant (노골적인)",
+			"유의어 4": "total (전적인, 완전한)",
+			"반의어 1": "partial (부분적인)",
+			"반의어 2": "conditional (조건부의)",
+			"반의어 3": "implicit (암묵적인)"
+		},
+		"example": "What he said was an outright lie."
+	},
+	{
+		"word": "seduce",
+		"pos": "동사",
+		"pronunciation": "/sɪˈduːs/",
+		"meanings": [
+			"유혹하다",
+			"성적으로 유혹하다",
+			"매혹하다",
+			"현혹하다",
+			"꾀어내다"
+		],
+		"forms": {
+			"3인칭 단수": "seduces",
+			"과거형": "seduced",
+			"과거분사": "seduced",
+			"현재분사": "seducing",
+			"현재진행형": "am / is / are seducing",
+			"과거진행형": "was / were seducing",
+			"관련 명사 1": "seduction (유혹, 매혹)",
+			"관련 명사 2": "seducer (유혹하는 사람)",
+			"관련 형용사": "seductive (유혹적인, 매혹적인)",
+			"관련 부사": "seductively (유혹적으로, 매혹적으로)",
+			"관련 표현 1": "seduce someone into doing something (누군가를 꾀어 ~하게 하다)",
+			"관련 표현 2": "be seduced by ~ (~에 매혹되다, 현혹되다)",
+			"관련 표현 3": "seductive smile (매혹적인 미소)",
+			"유의어 1": "tempt (유혹하다)",
+			"유의어 2": "entice (꾀다, 유인하다)",
+			"유의어 3": "allure (매혹하다)",
+			"유의어 4": "charm (매료시키다)",
+			"유의어 5": "captivate (마음을 사로잡다)",
+			"사용 상황": "상대방의 욕망이나 감정을 자극하여 자신에게 끌리게 하거나 특정 행동을 하도록 유혹할 때"
+		},
+		"example": "He was seduced by the promise of wealth and power."
+	},
+	{
+		"word": "ulterior",
+		"pos": "형용사",
+		"pronunciation": "/ʌlˈtɪriər/",
+		"meanings": [
+			"숨겨진",
+			"겉으로 드러나지 않는",
+			"이면에 있는",
+			"표면적인 이유와는 다른"
+		],
+		"forms": {
+			"비교급": "일반적으로 사용하지 않음",
+			"최상급": "일반적으로 사용하지 않음",
+			"관련 표현 1": "ulterior motive (숨은 동기, 속셈)",
+			"관련 표현 2": "ulterior purpose (숨겨진 목적)",
+			"관련 표현 3": "ulterior intention (숨은 의도)",
+			"관련 표현 4": "have an ulterior motive (다른 속셈이 있다)",
+			"관련 표현 5": "without any ulterior motives (아무런 속셈 없이)",
+			"유의어 1": "hidden (숨겨진)",
+			"유의어 2": "concealed (은폐된)",
+			"유의어 3": "undisclosed (공개되지 않은)",
+			"유의어 4": "underlying (이면에 존재하는, 근본적인)",
+			"반의어 1": "overt (공공연한, 명백한)",
+			"반의어 2": "explicit (명시적인)",
+			"사용 상황": "겉으로 드러난 행동이나 이유 뒤에 다른 목적이나 의도가 숨겨져 있음을 나타낼 때"
+		},
+		"example": "She wondered if he had an ulterior motive for being so kind to her."
+	},
+	{
+		"word": "intention",
+		"pos": "명사",
+		"pronunciation": "/ɪnˈtenʃən/",
+		"meanings": [
+			"의도",
+			"의향",
+			"목적",
+			"계획",
+			"속마음"
+		],
+		"forms": {
+			"단수형": "intention",
+			"복수형": "intentions",
+			"가산 여부": "가산·불가산명사",
+			"관련 동사": "intend (의도하다, ~할 작정이다)",
+			"관련 형용사 1": "intentional (의도적인, 고의적인)",
+			"관련 형용사 2": "unintentional (의도하지 않은)",
+			"관련 부사 1": "intentionally (의도적으로, 고의로)",
+			"관련 부사 2": "unintentionally (본의 아니게)",
+			"관련 표현 1": "ulterior intentions (숨겨진 의도, 속셈)",
+			"관련 표현 2": "good intentions (선의, 좋은 의도)",
+			"관련 표현 3": "have no intention of doing something (~할 생각이 전혀 없다)",
+			"관련 표현 4": "with the intention of doing something (~할 목적으로)",
+			"관련 표현 5": "make one's intentions clear (자신의 의도를 분명히 밝히다)",
+			"관련 표현 6": "What are your intentions? (네 의도가 뭐야?)",
+			"유의어 1": "intent (의도, 의향)",
+			"유의어 2": "purpose (목적)",
+			"유의어 3": "motive (동기)",
+			"유의어 4": "aim (목표)",
+			"유의어 5": "objective (목표, 목적)"
+		},
+		"example": "She couldn't figure out what his true intentions were."
+	},
+	{
+		"word": "affection",
+		"pos": "명사",
+		"pronunciation": "/əˈfekʃən/",
+		"meanings": [
+			"애정",
+			"애착",
+			"호감",
+			"사랑",
+			"다정한 마음"
+		],
+		"forms": {
+			"단수형": "affection",
+			"복수형": "affections",
+			"가산 여부": "주로 불가산명사",
+			"관련 형용사": "affectionate (애정 어린, 다정한)",
+			"관련 부사": "affectionately (애정을 담아, 다정하게)",
+			"관련 표현 1": "show affection (애정을 표현하다)",
+			"관련 표현 2": "feel affection for ~ (~에게 애정을 느끼다)",
+			"관련 표현 3": "win someone's affection (누군가의 애정을 얻다)",
+			"관련 표현 4": "a sign of affection (애정의 표시)",
+			"관련 표현 5": "public display of affection (공개적인 애정 표현)",
+			"관련 표현 6": "deep affection (깊은 애정)",
+			"유의어 1": "fondness (애정, 호감)",
+			"유의어 2": "attachment (애착)",
+			"유의어 3": "love (사랑)",
+			"유의어 4": "warmth (따뜻한 마음, 친근함)",
+			"반의어 1": "indifference (무관심)",
+			"반의어 2": "aversion (반감, 혐오)",
+			"사용 상황": "사람이나 동물, 사물 등에 대해 느끼는 따뜻하고 다정한 감정을 나타낼 때"
+		},
+		"example": "She looked at him with genuine affection in her eyes."
+	},
+	{
+		"word": "hesitantly",
+		"pos": "부사",
+		"pronunciation": "/ˈhezɪtəntli/",
+		"meanings": [
+			"머뭇거리며",
+			"망설이며",
+			"주저하며",
+			"확신하지 못한 채",
+			"조심스럽게"
+		],
+		"forms": {
+			"비교급": "more hesitantly",
+			"최상급": "most hesitantly",
+			"관련 동사": "hesitate (망설이다, 주저하다)",
+			"관련 형용사": "hesitant (망설이는, 주저하는)",
+			"관련 명사": "hesitation (망설임, 주저함)",
+			"관련 표현 1": "without hesitation (망설임 없이)",
+			"관련 표현 2": "hesitate to do something (~하기를 망설이다)",
+			"관련 표현 3": "be hesitant about ~ (~에 대해 망설이다)",
+			"관련 표현 4": "speak hesitantly (머뭇거리며 말하다)",
+			"관련 표현 5": "nod hesitantly (망설이듯 고개를 끄덕이다)",
+			"유의어 1": "tentatively (조심스럽게, 확신 없이)",
+			"유의어 2": "reluctantly (마지못해)",
+			"유의어 3": "uncertainly (확신하지 못한 채)",
+			"유의어 4": "cautiously (신중하게, 조심스럽게)",
+			"반의어 1": "confidently (자신 있게)",
+			"반의어 2": "decisively (단호하게)",
+			"반의어 3": "unhesitatingly (망설임 없이)",
+			"사용 상황": "불확실함, 긴장, 두려움 등으로 인해 말이나 행동을 선뜻 하지 못할 때"
+		},
+		"example": "She hesitantly reached for his hand, unsure of how he would react."
+	},
+	{
+		"word": "mesmerize",
+		"pos": "동사",
+		"pronunciation": "/ˈmezməraɪz/",
+		"meanings": [
+			"매혹하다",
+			"마음을 완전히 사로잡다",
+			"넋을 잃게 하다",
+			"최면에 걸린 듯 빠져들게 하다"
+		],
+		"forms": {
+			"3인칭 단수": "mesmerizes",
+			"과거형": "mesmerized",
+			"과거분사": "mesmerized",
+			"현재분사": "mesmerizing",
+			"현재진행형": "am / is / are mesmerizing",
+			"과거진행형": "was / were mesmerizing",
+			"관련 형용사 1": "mesmerized (넋을 잃은, 완전히 매료된)",
+			"관련 형용사 2": "mesmerizing (넋을 잃게 하는, 매혹적인)",
+			"관련 명사": "mesmerism (최면술)",
+			"관련 부사": "mesmerizingly (매혹적으로)",
+			"영국식 철자": "mesmerise",
+			"관련 표현 1": "be mesmerized by ~ (~에 완전히 매료되다)",
+			"관련 표현 2": "watch in a mesmerized state (넋을 잃고 바라보다)",
+			"관련 표현 3": "a mesmerizing gaze (매혹적인 눈빛)",
+			"관련 표현 4": "a mesmerizing performance (넋을 잃게 하는 공연)",
+			"유의어 1": "captivate (마음을 사로잡다)",
+			"유의어 2": "fascinate (매료시키다)",
+			"유의어 3": "enchant (황홀하게 하다)",
+			"유의어 4": "hypnotize (최면을 걸다)",
+			"유의어 5": "entrance (황홀경에 빠뜨리다)",
+			"사용 상황": "어떤 대상의 아름다움이나 매력에 압도되어 시선이나 정신을 떼기 어려운 상태를 묘사할 때"
+		},
+		"example": "He was completely mesmerized by the beauty of her eyes."
+	},
+	{
+		"word": "caress",
+		"pos": "동사",
+		"pronunciation": "/kəˈres/",
+		"meanings": [
+			"부드럽게 어루만지다",
+			"애정을 담아 쓰다듬다",
+			"다정하게 만지다",
+			"부드럽게 감싸다"
+		],
+		"forms": {
+			"3인칭 단수": "caresses",
+			"과거형": "caressed",
+			"과거분사": "caressed",
+			"현재분사": "caressing",
+			"현재진행형": "am / is / are caressing",
+			"과거진행형": "was / were caressing",
+			"관련 형용사": "caressing (애정 어린, 부드러운)",
+			"관련 부사": "caressingly (애정을 담아, 부드럽게)",
+			"관련 표현 1": "gently caress (부드럽게 어루만지다)",
+			"관련 표현 2": "caress someone's cheek (누군가의 뺨을 어루만지다)",
+			"관련 표현 3": "caress someone's hair (누군가의 머리카락을 쓰다듬다)",
+			"유의어 1": "stroke (쓰다듬다)",
+			"유의어 2": "fondle (애정을 담아 만지다)",
+			"유의어 3": "pet (귀여워하며 쓰다듬다)",
+			"유의어 4": "touch (만지다, 접촉하다)",
+			"사용 상황": "애정이나 친밀감을 표현하기 위해 상대방을 부드럽게 어루만질 때"
+		},
+		"example": "She gently caressed his cheek with her fingertips."
+	},
+	{
+		"word": "caress",
+		"pos": "명사",
+		"pronunciation": "/kəˈres/",
+		"meanings": [
+			"애정 어린 손길",
+			"부드러운 어루만짐",
+			"다정한 접촉"
+		],
+		"forms": {
+			"단수형": "caress",
+			"복수형": "caresses",
+			"가산 여부": "가산명사",
+			"관련 표현 1": "a gentle caress (부드러운 손길)",
+			"관련 표현 2": "a tender caress (다정한 손길)",
+			"관련 표현 3": "a loving caress (애정 어린 어루만짐)",
+			"관련 표현 4": "the caress of the breeze (산들바람의 부드러운 손길)",
+			"유의어 1": "gentle touch (부드러운 접촉)",
+			"유의어 2": "stroke (쓰다듬는 동작)",
+			"사용 상황": "애정이 담긴 신체적 접촉이나 부드러운 감각을 문학적으로 묘사할 때"
+		},
+		"example": "She closed her eyes, comforted by his gentle caress."
+	}
+	{
+		"word": "devour",
+		"pos": "동사",
+		"pronunciation": "/dɪˈvaʊər/",
+		"meanings": [
+			"게걸스럽게 먹다",
+			"허겁지겁 먹어 치우다",
+			"집어삼키다",
+			"파괴하거나 집어삼키듯 소모하다",
+			"열중하여 읽다",
+			"강렬한 감정에 사로잡히게 하다"
+		],
+		"forms": {
+			"3인칭 단수": "devours",
+			"과거형": "devoured",
+			"과거분사": "devoured",
+			"현재분사": "devouring",
+			"현재진행형": "am / is / are devouring",
+			"과거진행형": "was / were devouring",
+			"관련 명사": "devourer (먹어 치우는 자, 포식자)",
+			"관련 형용사": "devouring (집어삼키는 듯한, 강렬한)",
+			"관련 표현 1": "devour a meal (음식을 게걸스럽게 먹다)",
+			"관련 표현 2": "devour a book (책을 탐독하다)",
+			"관련 표현 3": "devour someone with one's eyes (누군가를 집어삼킬 듯 바라보다)",
+			"관련 표현 4": "be devoured by jealousy (질투심에 사로잡히다)",
+			"관련 표현 5": "be devoured by flames (화염에 휩싸이다)",
+			"유의어 1": "consume (소비하다, 먹어 치우다)",
+			"유의어 2": "gobble (게걸스럽게 먹다)",
+			"유의어 3": "swallow (삼키다)",
+			"유의어 4": "engulf (집어삼키다, 완전히 뒤덮다)",
+			"유의어 5": "wolf down (허겁지겁 먹어 치우다)",
+			"사용 상황": "무언가를 탐욕스럽게 먹거나 강렬한 욕망, 감정, 열정에 의해 대상을 집어삼키듯 소비할 때"
+		},
+		"example": "He devoured the entire book in a single night."
+	}
+	{
+		"word": "pamper",
+		"pos": "동사",
+		"pronunciation": "/ˈpæmpər/",
+		"meanings": [
+			"애지중지하다",
+			"극진히 보살피다",
+			"응석을 받아주다",
+			"지나치게 잘해 주다",
+			"호사를 누리게 하다"
+		],
+		"forms": {
+			"3인칭 단수": "pampers",
+			"과거형": "pampered",
+			"과거분사": "pampered",
+			"현재분사": "pampering",
+			"현재진행형": "am / is / are pampering",
+			"과거진행형": "was / were pampering",
+			"관련 형용사": "pampered (극진한 보살핌을 받는, 응석받이인)",
+			"관련 명사": "pampering (극진한 보살핌, 호사스러운 대접)",
+			"관련 표현 1": "pamper oneself (자신에게 호사를 베풀다)",
+			"관련 표현 2": "pamper someone with affection (누군가에게 애정을 듬뿍 쏟다)",
+			"관련 표현 3": "enjoy being pampered (극진한 대접을 즐기다)",
+			"관련 표현 4": "a pampered child (응석받이 아이)",
+			"관련 표현 5": "a pampering session (편안하고 호사스러운 관리 시간)",
+			"유의어 1": "spoil (응석을 받아주다, 버릇을 망치다)",
+			"유의어 2": "indulge (욕구를 충족시켜 주다)",
+			"유의어 3": "coddle (지나치게 보호하고 보살피다)",
+			"유의어 4": "cherish (소중히 여기다)",
+			"반의어 1": "neglect (소홀히 하다, 방치하다)",
+			"반의어 2": "mistreat (함부로 대하다)",
+			"사용 상황": "상대방에게 특별한 애정과 관심을 쏟거나 편안함과 즐거움을 충분히 누리도록 대접할 때"
+		},
+		"example": "She spent the entire evening pampering him after his exhausting day at work."
+	}
+	{
+		"word": "voluptuous",
+		"pos": "형용사",
+		"pronunciation": "/vəˈlʌptʃuəs/",
+		"meanings": [
+			"풍만한",
+			"육감적인",
+			"관능적인",
+			"감각적 쾌락을 주는",
+			"호화롭고 황홀한"
+		],
+		"forms": {
+			"비교급": "more voluptuous",
+			"최상급": "most voluptuous",
+			"관련 명사": "voluptuousness (풍만함, 관능미)",
+			"관련 부사": "voluptuously (관능적으로, 육감적으로)",
+			"관련 표현 1": "voluptuous figure (풍만하고 육감적인 몸매)",
+			"관련 표현 2": "voluptuous curves (풍만한 곡선)",
+			"관련 표현 3": "voluptuous lips (도톰하고 매혹적인 입술)",
+			"관련 표현 4": "voluptuous beauty (관능적인 아름다움)",
+			"관련 표현 5": "voluptuous pleasure (감각적인 쾌락)",
+			"유의어 1": "curvaceous (굴곡진 몸매를 가진)",
+			"유의어 2": "sensuous (감각적인, 관능적인)",
+			"유의어 3": "sensual (감각적 쾌락과 관련된, 관능적인)",
+			"유의어 4": "full-figured (풍만한 체형의)",
+			"유의어 5": "shapely (균형 잡히고 아름다운 형태의)",
+			"유의어 6": "luscious (감각적으로 매혹적인, 풍부한)",
+			"사용 상황": "풍만하고 매력적인 신체적 특징이나 감각적 만족감을 주는 대상을 묘사할 때"
+		},
+		"example": "The room was decorated with voluptuous fabrics and rich colors."
+	}
+	{
+		"word": "occasionally",
+		"pos": "부사",
+		"pronunciation": "/əˈkeɪʒənəli/",
+		"meanings": [
+			"가끔",
+			"때때로",
+			"이따금",
+			"간혹",
+			"드문드문"
+		],
+		"forms": {
+			"비교급": "일반적으로 사용하지 않음",
+			"최상급": "일반적으로 사용하지 않음",
+			"관련 명사": "occasion (경우, 때, 특별한 행사)",
+			"관련 형용사": "occasional (가끔의, 간헐적인)",
+			"관련 표현 1": "every now and then (이따금)",
+			"관련 표현 2": "from time to time (때때로)",
+			"관련 표현 3": "once in a while (가끔씩)",
+			"관련 표현 4": "on occasion (간혹, 때때로)",
+			"관련 표현 5": "on special occasions (특별한 날에)",
+			"유의어 1": "sometimes (때때로)",
+			"유의어 2": "at times (때로는)",
+			"유의어 3": "sporadically (산발적으로)",
+			"유의어 4": "intermittently (간헐적으로)",
+			"반의어 1": "frequently (빈번하게)",
+			"반의어 2": "constantly (끊임없이)",
+			"반의어 3": "always (항상)",
+			"사용 상황": "어떤 행동이나 사건이 자주 발생하지는 않지만 이따금 발생함을 나타낼 때"
+		},
+		"example": "She occasionally glanced at him while pretending to read her book."
+	}
+	{
+		"word": "vague",
+		"pos": "형용사",
+		"pronunciation": "/veɪɡ/",
+		"meanings": [
+			"모호한",
+			"애매한",
+			"막연한",
+			"불분명한",
+			"희미한",
+			"구체적이지 않은"
+		],
+		"forms": {
+			"비교급": "vaguer / more vague",
+			"최상급": "vaguest / most vague",
+			"관련 명사": "vagueness (모호함, 불명확함)",
+			"관련 부사": "vaguely (모호하게, 어렴풋이)",
+			"관련 표현 1": "vague memory (희미한 기억)",
+			"관련 표현 2": "vague feeling (막연한 느낌)",
+			"관련 표현 3": "vague idea (막연한 생각)",
+			"관련 표현 4": "vague answer (모호한 대답)",
+			"관련 표현 5": "vague description (불분명한 묘사)",
+			"관련 표현 6": "be vague about ~ (~에 대해 모호하게 말하다)",
+			"관련 표현 7": "not have the vaguest idea (전혀 알지 못하다)",
+			"유의어 1": "ambiguous (여러 가지로 해석될 수 있는)",
+			"유의어 2": "unclear (불명확한)",
+			"유의어 3": "indistinct (뚜렷하지 않은)",
+			"유의어 4": "obscure (이해하기 어려운, 불분명한)",
+			"유의어 5": "imprecise (정확하지 않은)",
+			"반의어 1": "clear (명확한)",
+			"반의어 2": "specific (구체적인)",
+			"반의어 3": "precise (정확한)",
+			"반의어 4": "definite (확실한, 명확한)",
+			"사용 상황": "기억, 감정, 생각, 설명 등이 명확하지 않거나 구체적인 정보가 부족할 때"
+		},
+		"example": "She had a vague feeling that something was wrong."
+	}
+	{
+		"word": "unease",
+		"pos": "명사",
+		"pronunciation": "/ʌnˈiːz/",
+		"meanings": [
+			"불안감",
+			"걱정",
+			"불편한 마음",
+			"마음이 놓이지 않는 상태",
+			"막연한 불안"
+		],
+		"forms": {
+			"가산 여부": "불가산명사",
+			"관련 명사": "uneasiness (불안함, 불편함)",
+			"관련 형용사": "uneasy (불안한, 마음이 편치 않은)",
+			"관련 부사": "uneasily (불안하게, 안절부절못하며)",
+			"관련 표현 1": "a sense of unease (불안감)",
+			"관련 표현 2": "a vague sense of unease (막연한 불안감)",
+			"관련 표현 3": "growing unease (점점 커지는 불안감)",
+			"관련 표현 4": "feel unease (불안감을 느끼다)",
+			"관련 표현 5": "with unease (불안한 마음으로)",
+			"관련 표현 6": "cause unease (불안감을 유발하다)",
+			"관련 표현 7": "ease someone's unease (누군가의 불안감을 덜어 주다)",
+			"유의어 1": "anxiety (불안, 근심)",
+			"유의어 2": "apprehension (앞으로 일어날 일에 대한 불안)",
+			"유의어 3": "discomfort (불편함)",
+			"유의어 4": "disquiet (심리적 불안, 동요)",
+			"유의어 5": "restlessness (초조함, 안절부절못함)",
+			"반의어 1": "ease (편안함)",
+			"반의어 2": "tranquility (평온함)",
+			"반의어 3": "peace of mind (마음의 평안)",
+			"사용 상황": "무언가 잘못되었거나 좋지 않은 일이 일어날 것 같아 마음이 편하지 않을 때"
+		},
+		"example": "A growing sense of unease crept over her as the room fell silent."
+	}
+	{
+		"word": "come up with",
+		"pos": "구동사",
+		"pronunciation": "/kʌm ʌp wɪð/",
+		"meanings": [
+			"생각해 내다",
+			"떠올리다",
+			"고안하다",
+			"제안하다",
+			"필요한 것을 마련하다"
+		],
+		"forms": {
+			"3인칭 단수": "comes up with",
+			"과거형": "came up with",
+			"과거분사": "come up with",
+			"현재분사": "coming up with",
+			"현재진행형": "am / is / are coming up with",
+			"과거진행형": "was / were coming up with",
+			"변형 유형": "불규칙 동사",
+			"관련 표현 1": "come up with an idea (아이디어를 생각해 내다)",
+			"관련 표현 2": "come up with a solution (해결책을 찾아내다)",
+			"관련 표현 3": "come up with an excuse (변명거리를 생각해 내다)",
+			"관련 표현 4": "come up with a plan (계획을 고안하다)",
+			"관련 표현 5": "come up with an answer (답을 생각해 내다)",
+			"관련 표현 6": "come up with the money (필요한 돈을 마련하다)",
+			"관련 표현 7": "How did you come up with that? (그런 생각을 어떻게 해냈어?)",
+			"유의어 1": "think of (생각해 내다, 떠올리다)",
+			"유의어 2": "think up (궁리하여 생각해 내다)",
+			"유의어 3": "devise (고안하다)",
+			"유의어 4": "invent (발명하다, 지어내다)",
+			"유의어 5": "figure out (생각하여 알아내다)",
+			"유의어 6": "conceive (구상하다)",
+			"사용 상황": "아이디어, 계획, 해결책, 변명 등을 생각해 내거나 필요한 자원을 마련할 때"
+		},
+		"example": "She couldn't come up with a convincing excuse for her behavior."
+	}
+	{
+		"word": "whim",
+		"pos": "명사",
+		"pronunciation": "/wɪm/",
+		"meanings": [
+			"변덕",
+			"충동",
+			"갑작스러운 욕구",
+			"즉흥적인 생각",
+			"일시적인 기분"
+		],
+		"forms": {
+			"단수형": "whim",
+			"복수형": "whims",
+			"가산 여부": "가산명사",
+			"관련 명사": "whimsy (기발함, 엉뚱함, 변덕)",
+			"관련 형용사": "whimsical (기발한, 엉뚱한, 변덕스러운)",
+			"관련 부사": "whimsically (기발하게, 엉뚱하게)",
+			"관련 표현 1": "on a whim (즉흥적으로, 충동적으로)",
+			"관련 표현 2": "at someone's whim (누군가의 변덕에 따라)",
+			"관련 표현 3": "at the whim of ~ (~의 자의적인 결정에 따라)",
+			"관련 표현 4": "a sudden whim (갑작스러운 충동)",
+			"관련 표현 5": "follow one's whims (자신의 변덕이나 충동을 따르다)",
+			"관련 표현 6": "cater to someone's every whim (누군가의 온갖 요구를 들어주다)",
+			"관련 표현 7": "on a mere whim (그저 순간적인 충동으로)",
+			"유의어 1": "impulse (충동)",
+			"유의어 2": "caprice (변덕, 갑작스러운 기분 변화)",
+			"유의어 3": "fancy (일시적인 취향이나 욕구)",
+			"유의어 4": "urge (강한 욕구, 충동)",
+			"반의어 1": "deliberation (숙고, 신중한 고려)",
+			"반의어 2": "premeditation (사전 계획, 사전 숙고)",
+			"사용 상황": "뚜렷한 이유나 계획 없이 순간적인 기분이나 욕구에 따라 행동하거나 결정할 때"
+		},
+		"example": "She decided to book a flight to Paris on a whim."
+	}
+	{
+		"word": "a little off",
+		"pos": "관용 표현",
+		"pronunciation": "/ə ˈlɪtəl ɔːf/",
+		"meanings": [
+			"조금 이상한",
+			"평소와 조금 다른",
+			"어딘가 어긋난",
+			"약간 부정확한",
+			"상태가 조금 좋지 않은",
+			"뭔가 미묘하게 잘못된"
+		],
+		"forms": {
+			"기본 표현": "be a little off (조금 이상하다)",
+			"관련 표현 1": "feel a little off (몸이나 기분이 평소와 조금 다르다)",
+			"관련 표현 2": "seem a little off (어딘가 조금 이상해 보이다)",
+			"관련 표현 3": "look a little off (평소와 달라 보이다)",
+			"관련 표현 4": "sound a little off (뭔가 이상하게 들리다)",
+			"관련 표현 5": "Something feels off. (뭔가 이상한 느낌이 든다.)",
+			"관련 표현 6": "Something is off about him. (그에게 뭔가 이상한 점이 있다.)",
+			"관련 표현 7": "be slightly off the mark (정확한 답이나 목표에서 조금 벗어나다)",
+			"유의어 1": "a bit strange (조금 이상한)",
+			"유의어 2": "not quite right (뭔가 제대로 되지 않은)",
+			"유의어 3": "somewhat unusual (다소 평소와 다른)",
+			"유의어 4": "slightly inaccurate (약간 부정확한)",
+			"유의어 5": "out of sorts (몸이나 기분이 좋지 않은)",
+			"사용 상황": "사람의 행동, 감정, 분위기, 신체 상태 또는 수치 등이 정상적이거나 기대했던 상태에서 조금 벗어났을 때"
+		},
+		"example": "She seemed a little off today, but I couldn't figure out why."
+	}
+	{
+		"word": "drift off",
+		"pos": "구동사",
+		"pronunciation": "/drɪft ɔːf/",
+		"meanings": [
+			"스르르 잠들다",
+			"서서히 잠에 빠지다",
+			"서서히 멀어지다",
+			"정신이나 집중력이 서서히 흐트러지다"
+		],
+		"forms": {
+			"3인칭 단수": "drifts off",
+			"과거형": "drifted off",
+			"과거분사": "drifted off",
+			"현재분사": "drifting off",
+			"현재진행형": "am / is / are drifting off",
+			"과거진행형": "was / were drifting off",
+			"관련 명사": "drift (표류, 서서히 이동함)",
+			"관련 표현 1": "drift off to sleep (스르르 잠들다)",
+			"관련 표현 2": "drift away (서서히 멀어지다)",
+			"관련 표현 3": "drift apart (관계가 서서히 멀어지다)",
+			"관련 표현 4": "drift into sleep (서서히 잠에 빠지다)",
+			"관련 표현 5": "let one's mind drift (생각이 흘러가는 대로 내버려 두다)",
+			"유의어 1": "fall asleep (잠들다)",
+			"유의어 2": "doze off (깜빡 잠들다)",
+			"유의어 3": "nod off (꾸벅꾸벅 졸다가 잠들다)",
+			"유의어 4": "zone out (멍해지다, 집중력을 잃다)",
+			"반의어 1": "wake up (잠에서 깨다)",
+			"반의어 2": "stay awake (깨어 있다)",
+			"사용 상황": "의식이나 집중력이 서서히 흐려지거나 자신도 모르게 자연스럽게 잠에 빠져들 때"
+		},
+		"example": "She slowly drifted off to sleep while listening to the sound of the rain."
+	}
+	{
+		"word": "wary",
+		"pos": "형용사",
+		"pronunciation": "/ˈweri/",
+		"meanings": [
+			"경계하는",
+			"조심하는",
+			"방심하지 않는",
+			"의심하며 주의하는",
+			"쉽게 신뢰하지 않는"
+		],
+		"forms": {
+			"비교급": "warier / more wary",
+			"최상급": "wariest / most wary",
+			"관련 명사": "wariness (경계심, 조심스러움)",
+			"관련 부사": "warily (경계하며, 조심스럽게)",
+			"관련 형용사": "unwary (경계하지 않는, 방심한)",
+			"관련 표현 1": "be wary of ~ (~을 경계하다)",
+			"관련 표현 2": "grow wary (점차 경계심을 품다)",
+			"관련 표현 3": "remain wary (계속 경계하다)",
+			"관련 표현 4": "a wary glance (경계하는 눈길)",
+			"관련 표현 5": "a wary expression (경계심 어린 표정)",
+			"관련 표현 6": "keep a wary eye on ~ (~을 경계하며 주시하다)",
+			"유의어 1": "cautious (신중한, 조심스러운)",
+			"유의어 2": "guarded (경계하는, 속내를 드러내지 않는)",
+			"유의어 3": "suspicious (의심하는)",
+			"유의어 4": "watchful (주의 깊게 살피는)",
+			"유의어 5": "vigilant (방심하지 않고 경계하는)",
+			"반의어 1": "trusting (쉽게 신뢰하는)",
+			"반의어 2": "careless (부주의한)",
+			"반의어 3": "unwary (방심한)",
+			"사용 상황": "잠재적인 위험이나 상대방의 숨겨진 의도를 의식하여 경계심을 유지할 때"
+		},
+		"example": "She cast a wary glance at him, unsure of his true intentions."
+	}
+	{
+		"word": "refusal",
+		"pos": "명사",
+		"pronunciation": "/rɪˈfjuːzəl/",
+		"meanings": [
+			"거절",
+			"거부",
+			"불응",
+			"받아들이기를 거부하는 행위"
+		],
+		"forms": {
+			"단수형": "refusal",
+			"복수형": "refusals",
+			"가산 여부": "가산·불가산명사",
+			"관련 동사": "refuse (거절하다, 거부하다)",
+			"관련 표현 1": "outright refusal (단호한 거절)",
+			"관련 표현 2": "polite refusal (정중한 거절)",
+			"관련 표현 3": "firm refusal (단호한 거부)",
+			"관련 표현 4": "flat refusal (딱 잘라 거절함)",
+			"관련 표현 5": "refusal to cooperate (협조 거부)",
+			"관련 표현 6": "refusal to admit defeat (패배를 인정하기를 거부함)",
+			"관련 표현 7": "take someone's refusal personally (누군가의 거절을 개인적인 감정으로 받아들이다)",
+			"관련 표현 8": "right of first refusal (우선매수권)",
+			"유의어 1": "rejection (거절, 퇴짜)",
+			"유의어 2": "denial (부인, 거부)",
+			"유의어 3": "declination (정중한 거절)",
+			"유의어 4": "noncompliance (불응, 불이행)",
+			"반의어 1": "acceptance (수락, 수용)",
+			"반의어 2": "consent (동의, 승낙)",
+			"반의어 3": "compliance (준수, 순응)",
+			"사용 상황": "요청, 제안, 명령 등을 받아들이지 않거나 특정 행동을 하기를 거부할 때"
+		},
+		"example": "Despite her polite refusal, he continued trying to persuade her."
+	}
+	{
+		"word": "provoke",
+		"pos": "동사",
+		"pronunciation": "/prəˈvoʊk/",
+		"meanings": [
+			"도발하다",
+			"자극하다",
+			"화나게 하다",
+			"유발하다",
+			"촉발하다",
+			"특정 감정이나 반응을 불러일으키다"
+		],
+		"forms": {
+			"3인칭 단수": "provokes",
+			"과거형": "provoked",
+			"과거분사": "provoked",
+			"현재분사": "provoking",
+			"현재진행형": "am / is / are provoking",
+			"과거진행형": "was / were provoking",
+			"관련 명사 1": "provocation (도발, 자극)",
+			"관련 명사 2": "provocateur (도발자, 선동가)",
+			"관련 형용사 1": "provocative (도발적인, 자극적인)",
+			"관련 형용사 2": "unprovoked (도발이나 자극 없이 발생한)",
+			"관련 부사": "provocatively (도발적으로, 자극적으로)",
+			"관련 표현 1": "provoke a reaction (반응을 유발하다)",
+			"관련 표현 2": "provoke anger (분노를 유발하다)",
+			"관련 표현 3": "provoke someone into doing something (누군가를 자극하여 특정 행동을 하게 만들다)",
+			"관련 표현 4": "provoke an argument (논쟁을 촉발하다)",
+			"관련 표현 5": "provoke curiosity (호기심을 불러일으키다)",
+			"관련 표현 6": "without provocation (아무런 도발이나 자극 없이)",
+			"관련 표현 7": "thought-provoking (생각할 거리를 주는)",
+			"유의어 1": "incite (선동하다, 부추기다)",
+			"유의어 2": "trigger (촉발하다, 유발하다)",
+			"유의어 3": "agitate (동요시키다, 불안하게 하다)",
+			"유의어 4": "irritate (짜증 나게 하다)",
+			"유의어 5": "instigate (부추기다, 선동하다)",
+			"유의어 6": "elicit (반응이나 답변을 이끌어 내다)",
+			"반의어 1": "soothe (진정시키다, 달래다)",
+			"반의어 2": "pacify (분노를 가라앉히다)",
+			"반의어 3": "appease (달래다, 불만을 누그러뜨리다)",
+			"사용 상황": "의도적으로 상대방을 자극하거나 특정 사건, 감정, 행동 또는 반응을 불러일으킬 때"
+		},
+		"example": "She remained calm despite his deliberate attempts to provoke her."
+	}
 ]
